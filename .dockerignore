@@ -1,0 +1,17 @@
+# Build outputs
+/target
+
+# Git and VCS
+/.git
+/.gitignore
+
+# IDE/editor
+/.idea
+/.vscode
+*.iml
+
+# OS files
+.DS_Store
+
+# Maven wrapper caches (optional to exclude large downloads in context)
+.mvn/
